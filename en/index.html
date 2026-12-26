@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Gabriel Cuesta Arza | CTO, applied AI for business</title>
+  <meta name="description" content="CTO based in Madrid. I bring artificial intelligence into real business operations and lead the teams and platforms behind it.">
+  <link rel="canonical" href="https://gabrielcuesta.com/en/">
+  <link rel="alternate" hreflang="es" href="https://gabrielcuesta.com/">
+  <link rel="alternate" hreflang="en" href="https://gabrielcuesta.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://gabrielcuesta.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gabriel Cuesta Arza | CTO, applied AI for business">
+  <meta property="og:description" content="CTO based in Madrid. I bring artificial intelligence into real business operations and lead the teams and platforms behind it.">
+  <meta property="og:url" content="https://gabrielcuesta.com/en/">
+  <meta property="og:image" content="https://gabrielcuesta.com/foto.jpg">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⟨G⟩</text></svg>">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #080D1C; --surface: #0F1628; --border: #1C2540; --border2: #2C3A60;
+      --red: #F0566A; --blue: #4BAAD4; --text: #DCE6F4; --muted: #8FA1C2;
+      --head: 'Space Grotesk', sans-serif; --body: 'Inter', sans-serif;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #F2F4F9; --surface: #FFFFFF; --border: #DDE3EF; --border2: #CBD3E7;
+        --red: #C0172C; --blue: #14698F; --text: #0D1220; --muted: #55627F;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg); color: var(--text); font-family: var(--body);
+      font-size: 16px; line-height: 1.7; -webkit-font-smoothing: antialiased;
+      padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px);
+    }
+    a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+
+    nav {
+      max-width: 900px; margin: 0 auto; padding: 1.6rem 2rem;
+      display: flex; justify-content: space-between; align-items: center; gap: .8rem;
+    }
+    .logo { font-family: var(--head); font-size: .85rem; font-weight: 600; color: var(--muted); }
+    .nav-links { display: flex; gap: .5rem; flex-shrink: 0; }
+    .btn {
+      display: inline-flex; align-items: center; white-space: nowrap; line-height: 1.4;
+      font-family: var(--head); font-size: .85rem; font-weight: 500; color: var(--text);
+      text-decoration: none; border: 1px solid var(--border2); padding: .45rem .9rem;
+      border-radius: 3px; transition: border-color .18s, background .18s;
+    }
+    .btn:hover { border-color: var(--blue); background: var(--surface); }
+
+    main { max-width: 900px; margin: 0 auto; padding: 0 2rem 4rem; }
+    section { padding: 3.5rem 0; border-top: 1px solid var(--border); }
+    h2 { font-family: var(--head); font-size: 1.5rem; font-weight: 600; line-height: 1.25; margin-bottom: 1.6rem; }
+    h3 { font-family: var(--head); font-size: 1.05rem; font-weight: 600; line-height: 1.35; }
+
+    .hero {
+      display: grid; grid-template-columns: 260px 1fr; gap: 3.5rem;
+      padding: 3rem 0 4rem; align-items: center; border-top: 0;
+    }
+    .photo-ring { border-radius: 5px; overflow: hidden; aspect-ratio: 1; border: 1px solid var(--border2); }
+    .photo-ring img {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+      filter: contrast(1.07) brightness(1.06) saturate(.78) hue-rotate(4deg);
+    }
+    h1 { font-family: var(--head); font-size: clamp(2.2rem, 4.6vw, 3.1rem); font-weight: 700; line-height: 1.06; }
+    .role { font-family: var(--head); font-weight: 600; color: var(--blue); margin: .7rem 0 .9rem; }
+    .claim { font-family: var(--head); font-size: 1.3rem; line-height: 1.45; max-width: 30rem; }
+    .claim em { font-style: normal; color: var(--red); font-weight: 500; }
+    .cta { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.5rem; }
+    .btn.main { background: var(--text); color: var(--bg); border-color: var(--text); }
+    .btn.main:hover { background: var(--blue); border-color: var(--blue); }
+
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; padding: 2.2rem 0; }
+    .stats strong { display: block; font-family: var(--head); font-size: 2rem; font-weight: 700; line-height: 1.2; white-space: nowrap; }
+    .stats span { display: block; font-size: .9rem; line-height: 1.5; color: var(--muted); }
+
+    .about p { max-width: 640px; margin-bottom: 1.2rem; }
+    .about p:last-child { margin-bottom: 0; }
+
+    .row { display: grid; grid-template-columns: 260px 1fr; gap: 2rem; padding: 1.2rem 0; border-top: 1px solid var(--border); }
+    .row:first-child { border-top: 0; padding-top: 0; } .row:last-child { padding-bottom: 0; }
+    .row p { color: var(--muted); }
+
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .card {
+      display: block; background: var(--surface); border: 1px solid var(--border); border-radius: 5px;
+      padding: 1.2rem 1.3rem; color: inherit; text-decoration: none; transition: border-color .18s;
+    }
+    .card:hover { border-color: var(--blue); }
+    .card h3 { color: var(--blue); overflow-wrap: anywhere; }
+    .card p { font-size: .94rem; line-height: 1.6; color: var(--muted); margin-top: .4rem; }
+
+    .lead { max-width: 640px; margin-bottom: 1.6rem; }
+    .games { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+    .game { display: flex; align-items: center; gap: .9rem; padding: .9rem 1rem; }
+    .game h3 { color: var(--text); }
+    .game p { margin-top: .1rem; font-size: .88rem; }
+    .gi { width: 34px; height: 34px; flex-shrink: 0; stroke: var(--blue); stroke-width: 1.65; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+
+    .contact .cta { margin-top: 0; }
+
+    @media (max-width: 680px) {
+      nav { padding: 1.1rem 1.2rem; }
+      .logo { display: none; }
+      .nav-links { width: 100%; }
+      .btn { padding: .55rem .9rem; }
+      main { padding: 0 1.2rem 3rem; }
+      section { padding: 2.6rem 0; }
+      .hero { grid-template-columns: 1fr; gap: 1.6rem; padding: 1.2rem 0 2.4rem; }
+      .photo-col { max-width: 150px; }
+      .claim { font-size: 1.15rem; }
+      .stats { grid-template-columns: 1fr 1fr; padding: 1.8rem 0; }
+      .stats strong { font-size: 1.7rem; }
+      .row { grid-template-columns: 1fr; gap: .3rem; }
+      .grid, .games { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+  </style>
+</head>
+<body>
+
+<nav>
+  <span class="logo">gabrielcuesta.com</span>
+  <div class="nav-links">
+    <a class="btn" href="../" hreflang="es" lang="es">Español</a>
+    <a class="btn" href="https://github.com/gabicuesta" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://www.linkedin.com/in/gabicuesta" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</nav>
+
+<main>
+
+  <section class="hero">
+    <div class="photo-col"><div class="photo-ring"><img src="../foto.jpg" width="600" height="600" alt="Gabriel Cuesta Arza"></div></div>
+    <div>
+      <h1>Gabriel Cuesta Arza</h1>
+      <p class="role">CTO · Innovation and artificial intelligence</p>
+      <p class="claim">I bring AI into real business operations and <em>measure what it changes.</em></p>
+      <div class="cta"><a class="btn main" href="mailto:gabicuesta@gmail.com">Email me</a></div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div><strong>25+ years</strong><span>in technology, from developer to executive</span></div>
+    <div><strong>70%</strong><span>of first-level calls handled by voice agents</span></div>
+    <div><strong>3×</strong><span>delivery capacity in a team that builds with AI agents</span></div>
+    <div><strong>2 to 30+</strong><span>people: growth of an engineering organisation</span></div>
+  </section>
+
+  <section class="about">
+    <h2>About me</h2>
+    <p>I started programming at 12 on a ZX Spectrum, because I wanted to know how video games worked on the inside. I have been a developer, founded my own mobile app company, and since 2018 I have led technology at companies backed by investment funds.</p>
+    <p>My rule is simple: if a task is repeated more than three times, automate it. Technology is only worth it when it turns into savings, revenue or a change that lasts for years.</p>
+    <p>The hard part of transforming a company is rarely the technology. It is the people. So I listen to criticism, and I show progress early and often. I also studied Law, which taught me to negotiate and to weigh the consequences of each decision.</p>
+  </section>
+
+  <section>
+    <h2>What I have put into production</h2>
+    <div class="rows">
+      <div class="row"><h3>Voice and chat agents</h3><p>They handle first-level customer service, grounded in dedicated knowledge bases (RAG), with quality controls and a handover to a person when needed.</p></div>
+      <div class="row"><h3>Engineering with AI agents</h3><p>Agents across the whole development cycle, with new roles, code review and quality standards shared by the team.</p></div>
+      <div class="row"><h3>Services inside AI assistants</h3><p>An MCP server that lets people use a digital service directly from Claude and ChatGPT.</p></div>
+      <div class="row"><h3>Modernisation without downtime</h3><p>Platforms with more than a decade of history, renewed and moved to the cloud without interrupting service.</p></div>
+      <div class="row"><h3>AI adoption and governance</h3><p>Training for non-technical teams, permitted uses, data handling and security controls.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Where I have done it</h2>
+    <div class="rows">
+      <div class="row"><h3>Digital platforms and services</h3><p>Leading technology, operations and innovation at companies in an international group.</p></div>
+      <div class="row"><h3>Fintech and banking</h3><p>Leading technology at a data and payments SaaS company. Before that, mobile apps for major banks.</p></div>
+      <div class="row"><h3>Mobility and insurance software</h3><p>Leading technology, with teams in Spain and Latin America.</p></div>
+      <div class="row"><h3>My own company</h3><p>Founder and CTO of an iOS and Android app company.</p></div>
+      <div class="row"><h3>Training and advisory</h3><p>Trainer in generative AI and automation for businesses, and adviser on AI adoption plans.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Open source</h2>
+    <div class="grid">
+      <a class="card" href="https://github.com/gabicuesta/agentic-engineering-template" target="_blank" rel="noopener"><h3>agentic-engineering-template</h3><p>A template for teams working with agents: shared instructions, guardrails, review, security and metrics.</p></a>
+      <a class="card" href="https://github.com/gabicuesta/llm-gateway" target="_blank" rel="noopener"><h3>llm-gateway</h3><p>One access point for Claude, GPT, Gemini and local models, with team budgets and personal data protection.</p></a>
+      <a class="card" href="https://github.com/gabicuesta/ai-renovation-estimator" target="_blank" rel="noopener"><h3>ai-renovation-estimator</h3><p>Turns photos and a description into an estimated quote, and compares models on quality, cost and latency.</p></a>
+      <a class="card" href="https://github.com/gabicuesta/spain-open-data-mcp" target="_blank" rel="noopener"><h3>spain-open-data-mcp</h3><p>An MCP server that gives AI agents access to Spanish public data: statistics, official gazette and land registry.</p></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>I also make games</h2>
+    <p class="lead">I still code for fun, sometimes for the same computer I started on.</p>
+    <div class="games">
+      <a class="card game" href="https://gabicuesta.itch.io/madriz-riders" target="_blank" rel="noopener"><svg class="gi" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="16" cy="16" r="11.5"/>
+            <circle cx="16" cy="16" r="2.8"/>
+            <path d="M5.2 13.2c3.8 1.2 7.3.4 10.8-1.4 3.5 1.8 7 2.6 10.8 1.4"/>
+            <path d="M8.3 20.2c2.7-.8 5.1.2 6.1 2.4.6 1.4.7 3 .4 4.6"/>
+            <path d="M23.7 20.2c-2.7-.8-5.1.2-6.1 2.4-.6 1.4-.7 3-.4 4.6"/>
+          </svg><div><h3>MADriz Riders</h3><p>Driving around Madrid</p></div></a>
+      <a class="card game" href="https://spectrumcomputing.co.uk/entry/34324/ZX-Spectrum/Flappy_the_Ghost" target="_blank" rel="noopener"><svg class="gi" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M7 26V14.5C7 8.7 10.7 5 16 5s9 3.7 9 9.5V26l-4-3-3 3-3-3-3 3-5-3.8"/>
+            <circle cx="12.5" cy="14" r="1.2"/>
+            <circle cx="19.5" cy="14" r="1.2"/>
+          </svg><div><h3>Flappy the Ghost</h3><p>For the ZX Spectrum</p></div></a>
+      <a class="card game" href="https://gabrielcuesta.com/bloqtrix/" target="_blank" rel="noopener"><svg class="gi" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="5.5" y="9" width="7" height="7" rx="1"/>
+            <rect x="12.5" y="9" width="7" height="7" rx="1"/>
+            <rect x="19.5" y="9" width="7" height="7" rx="1"/>
+            <rect x="12.5" y="16" width="7" height="7" rx="1"/>
+            <path d="M8 11.5h2M15 11.5h2M22 11.5h2M15 18.5h2" stroke-width="1.2" opacity=".55"/>
+          </svg><div><h3>Bloqtrix</h3><p>Block puzzle for the browser</p></div></a>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Let’s talk</h2>
+    <p class="lead">Want to bring AI into your company, or talk about technology and teams? Write to me in English or Spanish.</p>
+    <div class="cta">
+      <a class="btn main" href="mailto:gabicuesta@gmail.com">gabicuesta@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/gabicuesta" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </section>
+
+</main>
+
+</body>
+</html>
